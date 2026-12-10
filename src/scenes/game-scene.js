@@ -9,6 +9,8 @@ export class GameScene extends Phaser.Scene {
     });
   }
 
+  /** @type {Phaser.GameObjects.Image |null} */
+  #background = null;
   /**
    * @public
    * Tied to the Phaser Scene lifecycle. Will run one time after the PRELOAD
@@ -17,6 +19,16 @@ export class GameScene extends Phaser.Scene {
    */
   create() {
     // add game background
-    this.add.image(this.scale.width / 2, this.scale.height / 2, ASSET_KEYS.BACKGROUND);
+    this.#background = this.add.image(this.scale.width / 2, this.scale.height / 2, ASSET_KEYS.BACKGROUND);
+    this.#background.setDisplaySize(this.scale.width, this.scale.height);
+    this.scale.on('resize', (gameSize) => {
+      this.resize(gameSize);
+    });
+  }
+  update() {}
+  resize(gameSize) {
+    this.#background.setDisplaySize(gameSize.width, gameSize.height);
+    this.#background.setPosition(gameSize.width / 2, gameSize.height / 2);
+    console.log(`GameScene resize: ${gameSize.width} x ${gameSize.height}`);
   }
 }
