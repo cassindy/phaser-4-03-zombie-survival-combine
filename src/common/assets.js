@@ -16,9 +16,14 @@ export const IMAGE_ASSETS = [
 ];
 
 export const TEXTURE_ATLAS_ASSETS = [
+  // {
+  //   assetKey: ASSET_KEYS.OBJECTS,
+  //   textureURL: 'assets/images/spritesheet.png',
+  //   atlasURL: 'assets/images/spritesheet.json',
+  // },
   {
     assetKey: ASSET_KEYS.OBJECTS,
-    textureURL: 'assets/images/spritesheet.png',
-    atlasURL: 'assets/images/spritesheet.json',
+    textureURL: 'assets/images/texture.png',
+    atlasURL: 'assets/images/texture.json',
   },
 ];
