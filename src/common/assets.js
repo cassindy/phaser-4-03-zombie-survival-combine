@@ -2,6 +2,7 @@ export const ASSET_KEYS = Object.freeze({
   BACKGROUND: 'BACKGROUND',
   OBJECTS: 'OBJECTS',
   JAR: 'JAR',
+  STONESLOTS: 'STONESLOTS',
 });
 
 export const IMAGE_ASSETS = [
@@ -16,13 +17,13 @@ export const IMAGE_ASSETS = [
 ];
 
 export const TEXTURE_ATLAS_ASSETS = [
-  // {
-  //   assetKey: ASSET_KEYS.OBJECTS,
-  //   textureURL: 'assets/images/spritesheet.png',
-  //   atlasURL: 'assets/images/spritesheet.json',
-  // },
   {
     assetKey: ASSET_KEYS.OBJECTS,
+    textureURL: 'assets/images/spritesheet.png',
+    atlasURL: 'assets/images/spritesheet.json',
+  },
+  {
+    assetKey: ASSET_KEYS.STONESLOTS,
     textureURL: 'assets/images/stonesheet.png',
     atlasURL: 'assets/images/stonesheet.json',
   },

@@ -11,6 +11,8 @@ export class GameScene extends Phaser.Scene {
 
   /** @type {Phaser.GameObjects.Image |null} */
   #background = null;
+  /** @type {Phaser.GameObjects.Image |null} */
+  #stoneslot = null;
   /**
    * @public
    * Tied to the Phaser Scene lifecycle. Will run one time after the PRELOAD
@@ -24,6 +26,7 @@ export class GameScene extends Phaser.Scene {
     this.scale.on('resize', (gameSize) => {
       this.resize(gameSize);
     });
+    this.#stoneslot = this.add.image(this.scale.width / 2, this.scale.height / 2, ASSET_KEYS.STONESLOTS);
   }
   update() {}
   resize(gameSize) {
