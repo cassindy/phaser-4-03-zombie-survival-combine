@@ -7,7 +7,7 @@ export const ASSET_KEYS = Object.freeze({
 export const IMAGE_ASSETS = [
   {
     assetKey: ASSET_KEYS.BACKGROUND,
-    path: 'assets/images/2.png',
+    path: 'assets/images/background3.png',
   },
   {
     assetKey: ASSET_KEYS.JAR,
@@ -23,7 +23,7 @@ export const TEXTURE_ATLAS_ASSETS = [
   // },
   {
     assetKey: ASSET_KEYS.OBJECTS,
-    textureURL: 'assets/images/texture.png',
-    atlasURL: 'assets/images/texture.json',
+    textureURL: 'assets/images/stonesheet.png',
+    atlasURL: 'assets/images/stonesheet.json',
   },
 ];
