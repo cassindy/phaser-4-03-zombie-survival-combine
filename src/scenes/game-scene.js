@@ -13,6 +13,8 @@ export class GameScene extends Phaser.Scene {
   #background = null;
   /** @type {Phaser.GameObjects.Image |null} */
   #stoneslot = null;
+  /** @type {string | null} */
+  #gameScene = null;
   /**
    * @public
    * Tied to the Phaser Scene lifecycle. Will run one time after the PRELOAD
@@ -20,6 +22,18 @@ export class GameScene extends Phaser.Scene {
    * @returns {void}
    */
   create() {
+    // 抓出game的尺寸，確定是橫向還是直向
+    const gameWidth = this.scale.width;
+    const gameHeight = this.scale.height;
+    console.log(`GameScene create: ${gameWidth} x ${gameHeight}`);
+    if (gameWidth / gameHeight > 1) {
+      console.log('GameScene create: Landscape');
+      this.#gameScene = 'landscape';
+    } else {
+      console.log('GameScene create: Portrait');
+      this.#gameScene = 'portrait';
+    }
+
     // add game background
     this.#background = this.add.image(this.scale.width / 2, this.scale.height / 2, ASSET_KEYS.BACKGROUND);
     this.#background.setDisplaySize(this.scale.width, this.scale.height);
@@ -28,6 +42,8 @@ export class GameScene extends Phaser.Scene {
     });
 
     this.#stoneslot = this.add.image(this.scale.width / 2, this.scale.height / 2, ASSET_KEYS.STONESLOTS);
+
+    // add Nav bar
   }
   update() {}
   resize(gameSize) {
