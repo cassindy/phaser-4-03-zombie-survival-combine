@@ -26,6 +26,7 @@ export class GameScene extends Phaser.Scene {
     this.scale.on('resize', (gameSize) => {
       this.resize(gameSize);
     });
+
     this.#stoneslot = this.add.image(this.scale.width / 2, this.scale.height / 2, ASSET_KEYS.STONESLOTS);
   }
   update() {}
