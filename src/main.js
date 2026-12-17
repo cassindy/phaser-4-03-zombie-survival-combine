@@ -13,7 +13,7 @@ const gameConfig = {
     width: 1280,
     height: 720,
     autoCenter: Phaser.Scale.CENTER_BOTH,
-    mode: Phaser.Scale.ENVELOP,
+    mode: Phaser.Scale.RESIZE,
   },
   backgroundColor: '#000000',
 };

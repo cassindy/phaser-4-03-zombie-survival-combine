@@ -3,7 +3,7 @@ export const ASSET_KEYS = Object.freeze({
   OBJECTS: 'OBJECTS',
   JAR: 'JAR',
   STONESLOTS: 'STONESLOTS',
-  yNumberSheet: 'yNumberSheet',
+  UIIconSheet: 'UIIconSheet',
   gNumberSheet: 'gNumberSheet',
 });
 
@@ -35,7 +35,7 @@ export const TEXTURE_ATLAS_ASSETS = [
     atlasURL: 'assets/images/gNumberSheet.json',
   },
   {
-    assetKey: ASSET_KEYS.yNumberSheet,
+    assetKey: ASSET_KEYS.UIIconSheet,
     textureURL: 'assets/images/yNumberSheet.png',
     atlasURL: 'assets/images/yNumberSheet.json',
   },

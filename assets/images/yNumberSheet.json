@@ -22,7 +22,8 @@
       "pivot": {
         "x": 0.5,
         "y": 0.5
-      }
+      },
+      "name": "shop"
     },
     "2.png": {
       "frame": {
@@ -46,7 +47,8 @@
       "pivot": {
         "x": 0.5,
         "y": 0.5
-      }
+      },
+      "name": "bank"
     },
     "3.png": {
       "frame": {
@@ -70,7 +72,8 @@
       "pivot": {
         "x": 0.5,
         "y": 0.5
-      }
+      },
+      "name": "fight"
     },
     "4.png": {
       "frame": {
@@ -94,7 +97,8 @@
       "pivot": {
         "x": 0.5,
         "y": 0.5
-      }
+      },
+      "name": "farm"
     },
     "5.png": {
       "frame": {
@@ -118,7 +122,8 @@
       "pivot": {
         "x": 0.5,
         "y": 0.5
-      }
+      },
+      "name": "settlement"
     },
     "6.png": {
       "frame": {
@@ -142,7 +147,8 @@
       "pivot": {
         "x": 0.5,
         "y": 0.5
-      }
+      },
+      "name": "woodchopping"
     },
     "7.png": {
       "frame": {
@@ -166,7 +172,8 @@
       "pivot": {
         "x": 0.5,
         "y": 0.5
-      }
+      },
+      "name": "fishing"
     },
     "8.png": {
       "frame": {
@@ -190,7 +197,8 @@
       "pivot": {
         "x": 0.5,
         "y": 0.5
-      }
+      },
+      "name": "mining"
     },
     "9.png": {
       "frame": {
@@ -214,7 +222,8 @@
       "pivot": {
         "x": 0.5,
         "y": 0.5
-      }
+      },
+      "name": "craft"
     }
   },
   "meta": {
